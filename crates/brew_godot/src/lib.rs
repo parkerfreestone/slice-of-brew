@@ -4,5 +4,3 @@ struct BrewExtension;
 
 #[gdextension]
 unsafe impl ExtensionLibrary for BrewExtension {}
-
-mod player;
