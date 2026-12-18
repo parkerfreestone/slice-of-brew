@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.8
+reloadable = true
+
+[libraries]
+linux.debug.x86_64 =     "res://../target/debug/libbrew_godot.so"
+linux.release.x86_64 =   "res://../target/release/libbrew_godot.so"
+windows.debug.x86_64 =   "res://../target/debug/brew_godot.dll"
+windows.release.x86_64 = "res://../target/release/brew_godot.dll"
+macos.debug =            "res://../target/debug/libbrew_godot.dylib"
+macos.release =          "res://../target/release/libbrew_godot.dylib"
+macos.debug.arm64 =      "res://../target/debug/libbrew_godot.dylib"
+macos.release.arm64 =    "res://../target/release/libbrew_godot.dylib"

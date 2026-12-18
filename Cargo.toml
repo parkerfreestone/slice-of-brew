@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/brew_core",
+    "crates/brew_godot"
+]
