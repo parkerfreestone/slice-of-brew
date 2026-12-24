@@ -1,0 +1,26 @@
+[brewing]
+fermentation_minutes = 2880 # two in-game days
+
+[brewing.mash]
+minutes = 60
+energy = 15
+
+[brewing.boil]
+minutes = 90
+energy = 15
+
+[brewing.pitch]
+minutes = 15
+energy = 5
+
+[brewing.keg]
+minutes = 30
+energy = 10
+
+[sleep]
+minutes_per_energy = 5  # 8 hours of sleep restores 96
+
+[beers.pale_ale]
+name = "Pale Ale"
+price_cents = 500
+servings_per_batch = 40
